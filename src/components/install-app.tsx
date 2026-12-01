@@ -37,7 +37,7 @@ export function InstallSteps({ platform }: { platform: Platform }) {
         <Step n={2}>
           {t('Scroll down and tap Add to Home Screen')} <PlusSquare className={inlineIcon} aria-hidden />
         </Step>
-        <Step n={3}>{t('Tap Add. Open Al-Rasiyat from your Home Screen.')}</Step>
+        <Step n={3}>{t('Tap Add. Open Daily Tasks from your Home Screen.')}</Step>
       </ol>
     );
   }
@@ -47,7 +47,7 @@ export function InstallSteps({ platform }: { platform: Platform }) {
         {t('Open the browser menu')} <MoreVertical className={inlineIcon} aria-hidden />
       </Step>
       <Step n={2}>{t('Tap Install app (or Add to Home screen).')}</Step>
-      <Step n={3}>{t('Confirm. Al-Rasiyat opens like a regular app.')}</Step>
+      <Step n={3}>{t('Confirm. Daily Tasks opens like a regular app.')}</Step>
     </ol>
   );
 }
@@ -73,7 +73,7 @@ export function InstallBanner() {
       <div className="flex items-start gap-3">
         <img src={withBase('/icons/icon-192.png')} alt="" className="h-10 w-10 shrink-0 rounded-xl" />
         <div className="min-w-0 flex-1">
-          <p className="text-sm font-semibold text-slate-900">{t('Install Al-Rasiyat on this device')}</p>
+          <p className="text-sm font-semibold text-slate-900">{t('Install Daily Tasks on this device')}</p>
           <p className="text-sm text-slate-500">{t('Open it from your Home Screen like an app and get task alerts.')}</p>
           <div className="mt-3 flex flex-wrap gap-2">
             {canPrompt ? (
@@ -111,11 +111,11 @@ export function InstallCard() {
     <Card title={t('Install the app')}>
       {standalone ? (
         <p className="flex items-center gap-2 text-sm text-success-700">
-          <CheckCircle2 className="h-5 w-5" aria-hidden /> {t('Al-Rasiyat is installed and running as an app on this device.')}
+          <CheckCircle2 className="h-5 w-5" aria-hidden /> {t('Daily Tasks is installed and running as an app on this device.')}
         </p>
       ) : (
         <div className="space-y-5">
-          <p className="text-sm text-slate-600">{t('Add Al-Rasiyat to your Home Screen to open it full-screen, like a native app.')}</p>
+          <p className="text-sm text-slate-600">{t('Add Daily Tasks to your Home Screen to open it full-screen, like a native app.')}</p>
           {canPrompt && (
             <Button onClick={() => void promptInstall()} className="w-full sm:w-auto">
               <Download className="h-4 w-4" aria-hidden /> {t('Install app')}

@@ -14,7 +14,7 @@ export function AuthLayout({ title, subtitle, children }: { title: string; subti
           <p className="text-2xl font-semibold leading-snug text-slate-900">{t('Every task, reply and deadline — in one place.')}</p>
           <p className="mt-3 text-sm leading-relaxed text-slate-600">{t('Assign work, follow progress and get notified the moment something changes.')}</p>
         </div>
-        <p className="text-xs text-slate-500">© {new Date().getFullYear()} {t('Al-Rasiyat')}</p>
+        <p className="text-xs text-slate-500">© {new Date().getFullYear()} {t('Daily Tasks')}</p>
       </aside>
       <main className="relative flex flex-1 items-center justify-center px-4 pb-[env(safe-area-inset-bottom)] pt-[calc(4.5rem+env(safe-area-inset-top))] lg:pt-0">
         <button

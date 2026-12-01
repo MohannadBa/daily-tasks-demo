@@ -21,7 +21,7 @@ export default function LoginPage() {
   const { t, locale } = useT();
   const router = useRouter();
   const qc = useQueryClient();
-  const [email, setEmail] = useState('manager@alrasiyat.demo');
+  const [email, setEmail] = useState('manager@dailytasks.demo');
   const [password, setPassword] = useState('demo');
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
@@ -51,7 +51,7 @@ export default function LoginPage() {
   };
 
   return (
-    <AuthLayout title={t('Sign in to Al-Rasiyat')} subtitle={t('Interactive demo — choose an account to explore')}>
+    <AuthLayout title={t('Sign in to Daily Tasks')} subtitle={t('Interactive demo — choose an account to explore')}>
       <div className="space-y-3">
         {PERSONAS.map(({ id, role, hint, icon: Icon }) => (
           <button

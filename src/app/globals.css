@@ -1,10 +1,8 @@
 @import "tailwindcss";
 
 /*
- * Al-Rasiyat design tokens — single source of truth for colour, type and radius.
- * Brand colour is measured from the official logo (apps/web/assets/brand/alrasiyat-logo-source.jpeg):
- * gold #C0903D (mean of 1,853 solid logo pixels). The logo contains only this gold on white, so
- * every brand shade is a tint/shade of that hue (38°). Neutrals are warm greys of the same hue.
+ * Daily Tasks design tokens — single source of truth for colour, type and radius.
+ * Brand colour: gold #C0903D; every brand shade is a tint/shade of that hue (38°). Neutrals are warm greys of the same hue.
  * Contrast (WCAG): white text needs brand-600 or darker (4.8:1); brand-500 is for accents, icons,
  * focus rings and large graphics only (2.9:1 on white).
  */

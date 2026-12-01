@@ -59,14 +59,14 @@ function Notice({ tone, title, children }: { tone: 'amber' | 'red' | 'blue'; tit
 function DeniedHelp() {
   const { t } = useT();
   return (
-    <Notice tone="red" title={t('Notifications are blocked for Al-Rasiyat')}>
+    <Notice tone="red" title={t('Notifications are blocked for Daily Tasks')}>
       <p>{t('The browser will not ask again. Turn them back on in your device settings, then return here:')}</p>
       <ul className="list-disc space-y-1 ps-5">
         <li>
-          <strong>{t('iPhone / iPad')}:</strong> {t('Settings → Notifications → Al-Rasiyat → Allow Notifications.')}
+          <strong>{t('iPhone / iPad')}:</strong> {t('Settings → Notifications → Daily Tasks → Allow Notifications.')}
         </li>
         <li>
-          <strong>{t('Android')}:</strong> {t('Long-press the Al-Rasiyat icon → App info → Notifications → Allow. In Chrome: ⋮ → Settings → Site settings → Notifications.')}
+          <strong>{t('Android')}:</strong> {t('Long-press the Daily Tasks icon → App info → Notifications → Allow. In Chrome: ⋮ → Settings → Site settings → Notifications.')}
         </li>
         <li>
           <strong>{t('Computer')}:</strong> {t('Click the icon left of the address bar → Notifications → Allow, then reload the page.')}
@@ -137,7 +137,7 @@ export default function NotificationSettingsPage() {
             : code === 'server-disabled'
               ? t('Push notifications are not configured on the server yet.')
               : code === 'ios-install'
-                ? t('Add Al-Rasiyat to your Home Screen first, then open it from there.')
+                ? t('Add Daily Tasks to your Home Screen first, then open it from there.')
                 : code === 'unsupported'
                   ? t('This browser does not support push notifications.')
                   : t('Could not turn on notifications: {msg}', { msg: (e as Error).message }),
@@ -168,7 +168,7 @@ export default function NotificationSettingsPage() {
 
   return (
     <>
-      <PageHeader title={t('Notification settings')} subtitle={t('Get task alerts on this phone or computer, even when Al-Rasiyat is closed.')} />
+      <PageHeader title={t('Notification settings')} subtitle={t('Get task alerts on this phone or computer, even when Daily Tasks is closed.')} />
       <div className="grid gap-4 sm:gap-6 lg:grid-cols-2">
         <Card title={t('This device')}>
           <div className="space-y-4">
@@ -180,9 +180,9 @@ export default function NotificationSettingsPage() {
             )}
             {support.iosNeedsInstall && (
               <Notice tone="amber" title={t('Install the app to get notifications on iPhone')}>
-                <p>{t('On iPhone and iPad, notifications only work in the Al-Rasiyat app on your Home Screen (iOS 16.4 or later), not in a Safari tab.')}</p>
+                <p>{t('On iPhone and iPad, notifications only work in the Daily Tasks app on your Home Screen (iOS 16.4 or later), not in a Safari tab.')}</p>
                 <InstallSteps platform={support.platform} />
-                <p>{t('Then open Al-Rasiyat from the Home Screen and come back to this page.')}</p>
+                <p>{t('Then open Daily Tasks from the Home Screen and come back to this page.')}</p>
               </Notice>
             )}
             {!support.iosNeedsInstall && !support.supported && (
@@ -224,7 +224,7 @@ export default function NotificationSettingsPage() {
             {testSentAt && (
               <Notice tone="blue" title={t('Test notification queued')}>
                 <p>{t('It usually arrives within seconds, but Apple and Google decide the exact delivery time. "Accepted by push service" below means it left our server — not that your phone showed it.')}</p>
-                <p>{t("Nothing appeared? Check Focus / Do Not Disturb, that notifications for Al-Rasiyat are allowed in system settings, and that the phone is online.")}</p>
+                <p>{t("Nothing appeared? Check Focus / Do Not Disturb, that notifications for Daily Tasks are allowed in system settings, and that the phone is online.")}</p>
               </Notice>
             )}
           </div>
@@ -250,12 +250,12 @@ export default function NotificationSettingsPage() {
             <div>
               <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">{t('iPhone & iPad (iOS 16.4+)')}</p>
               <InstallSteps platform="ios-safari" />
-              <p className="mt-2 text-sm text-slate-600">{t('Open Al-Rasiyat from the Home Screen → Notification settings → Enable notifications → Allow.')}</p>
+              <p className="mt-2 text-sm text-slate-600">{t('Open Daily Tasks from the Home Screen → Notification settings → Enable notifications → Allow.')}</p>
             </div>
             <div>
               <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">{t('Android (Chrome)')}</p>
               <InstallSteps platform="android" />
-              <p className="mt-2 text-sm text-slate-600">{t('Open Al-Rasiyat → Notification settings → Enable notifications → Allow.')}</p>
+              <p className="mt-2 text-sm text-slate-600">{t('Open Daily Tasks → Notification settings → Enable notifications → Allow.')}</p>
             </div>
             <div>
               <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">{t('Enabling notifications')}</p>

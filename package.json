@@ -1,8 +1,8 @@
 {
-  "name": "alrasiyat-tasks-demo",
+  "name": "daily-tasks-demo",
   "version": "1.0.0",
   "private": true,
-  "description": "Standalone interactive demo of the Al-Rasiyat task-management platform (fictional data, no backend).",
+  "description": "Standalone interactive demo of a task-management platform (fictional data, no backend).",
   "scripts": {
     "dev": "next dev -p 3005",
     "build": "next build",

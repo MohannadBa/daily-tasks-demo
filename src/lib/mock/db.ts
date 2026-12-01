@@ -273,7 +273,7 @@ export interface Db {
   pushEnabled: Record<string, boolean>;
 }
 
-const KEY = 'alrasiyat-demo:v2';
+const KEY = 'dailytasks-demo:v2';
 const VERSION = 2;
 let db: Db | null = null;
 

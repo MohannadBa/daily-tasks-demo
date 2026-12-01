@@ -19,7 +19,7 @@ export interface PushSupport {
   iosNeedsInstall: boolean;
 }
 
-const KEY = 'alrasiyat-demo:push';
+const KEY = 'dailytasks-demo:push';
 const on = () => typeof window !== 'undefined' && window.localStorage.getItem(KEY) === '1';
 
 export function getPushSupport(): PushSupport {

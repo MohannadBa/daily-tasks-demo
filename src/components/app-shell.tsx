@@ -194,7 +194,7 @@ function Shell({ children }: { children: ReactNode }) {
   ];
 
   const sectionTitle =
-    [...desktopNav, ...secondary].filter((n) => n.href !== '/' && active(n.href)).sort((a, b) => b.href.length - a.href.length)[0]?.label ?? t('Al-Rasiyat');
+    [...desktopNav, ...secondary].filter((n) => n.href !== '/' && active(n.href)).sort((a, b) => b.href.length - a.href.length)[0]?.label ?? t('Daily Tasks');
   const parent = parentOf(pathname);
   const goBack = () => {
     // The installed app has no browser back button. Go back only within this app session;
@@ -214,7 +214,7 @@ function Shell({ children }: { children: ReactNode }) {
             <Logo size={44} />
             <div className="min-w-0">
               <p className="flex items-center gap-2 text-sm font-semibold text-slate-900">
-                {t('Al-Rasiyat')}
+                {t('Daily Tasks')}
                 <span className="rounded-full bg-brand-50 px-2 py-0.5 text-[11px] font-medium text-brand-700 ring-1 ring-inset ring-brand-200">{t('Demo')}</span>
               </p>
               <p className="truncate text-xs text-slate-500">{me.companyName}</p>
@@ -271,7 +271,7 @@ function Shell({ children }: { children: ReactNode }) {
             </span>
           )}
           <div className="min-w-0 flex-1 px-1">
-            <p className="truncate text-base font-semibold text-slate-900">{pathname === '/' ? t('Al-Rasiyat') : sectionTitle}</p>
+            <p className="truncate text-base font-semibold text-slate-900">{pathname === '/' ? t('Daily Tasks') : sectionTitle}</p>
             {pathname === '/' && <p className="-mt-0.5 truncate text-xs text-slate-500">{me.companyName}</p>}
           </div>
           <button onClick={switchLanguage} className="h-11 rounded-full px-3 text-sm font-medium text-slate-600 active:bg-slate-100" aria-label={t('Change language')}>

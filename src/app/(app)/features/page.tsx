@@ -74,7 +74,7 @@ function FlowPreview({ steps }: { steps: Txt[] }) {
 function ProgressPreview() {
   const { locale } = useT();
   const rows = [
-    { l: T('برج الراسيات التجاري', 'Commercial Tower'), v: 72 },
+    { l: T('برج الأعمال التجاري', 'Commercial Tower'), v: 72 },
     { l: T('مجمع الياسمين', 'Al-Yasmin Compound'), v: 58 },
     { l: T('برنامج الجودة', 'ISO Program'), v: 41 },
   ];
@@ -287,7 +287,7 @@ export default function FeaturesPage() {
             <Badge tone="gray">{L(T('نسخة تجريبية تفاعلية', 'Interactive demo'))}</Badge>
             <h1 className="mt-3 text-2xl font-semibold leading-snug tracking-tight text-slate-900 sm:text-3xl">{L(T('كل مهمة ورد وموعد — في مكان واحد', 'Every task, reply and deadline — in one place'))}</h1>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">
-              {L(T('منصة الراسيات لإدارة المهام: يُسند المديرون العمل، ويتابع الموظفون مهامهم من جوالاتهم، وتمر كل مهمة بمسار اعتماد واضح مع قياس سري للأداء وتقارير جاهزة.', 'Al-Rasiyat task management: managers assign work, employees handle it from their phones, every task follows a clear approval path, with private performance ratings and ready-made reports.'))}
+              {L(T('منصة المهام اليومية: يُسند المديرون العمل، ويتابع الموظفون مهامهم من جوالاتهم، وتمر كل مهمة بمسار اعتماد واضح مع قياس سري للأداء وتقارير جاهزة.', 'Daily Tasks: managers assign work, employees handle it from their phones, every task follows a clear approval path, with private performance ratings and ready-made reports.'))}
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
               <LinkButton href="/">{L(T('افتح لوحة التحكم', 'Open the dashboard'))}</LinkButton>
@@ -296,7 +296,9 @@ export default function FeaturesPage() {
               </LinkButton>
             </div>
           </div>
-          <Logo size={150} lockup className="hidden lg:inline-flex" />
+          <div className="hidden lg:block">
+            <Logo size={150} lockup />
+          </div>
         </div>
         <div className="grid grid-cols-2 gap-3 border-t border-brand-100 p-4 sm:grid-cols-4 sm:p-5">
           <Kpi label={L(T('مشاريع في عرضك', 'Projects in your view'))} value={projects.data?.length ?? '—'} />

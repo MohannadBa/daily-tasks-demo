@@ -18,7 +18,7 @@ test.beforeEach(async ({ page }) => {
 test('defaults to Arabic RTL and the original brand', async ({ page }) => {
   await page.goto('/login/');
   await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
-  await expect(page.getByRole('heading', { name: 'تسجيل الدخول إلى الراسيات' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'تسجيل الدخول إلى المهام اليومية' })).toBeVisible();
   const primary = await page.getByRole('button', { name: 'تسجيل الدخول', exact: true }).evaluate((b) => getComputedStyle(b).backgroundColor);
   expect(primary).toBe('rgb(143, 107, 45)'); // brand-600
 });
@@ -104,7 +104,7 @@ test('features page lists every key feature', async ({ page }) => {
 
 test('reset restores the sample data', async ({ page }) => {
   await signIn(page, 'Project manager');
-  const count = () => page.evaluate(() => JSON.parse(localStorage.getItem('alrasiyat-demo:v2')!).personal.length);
+  const count = () => page.evaluate(() => JSON.parse(localStorage.getItem('dailytasks-demo:v2')!).personal.length);
   const before = await count();
   await page.goto('/personal/');
   await page.getByRole('button', { name: 'New personal task' }).first().click();

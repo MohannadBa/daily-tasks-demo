@@ -30,20 +30,20 @@ interface TaskSpec {
 }
 
 const users: Array<{ id: string; ar: string; en: string; email: string; role: Db['users'][number]['role']; deps: string[]; tAr: string; tEn: string }> = [
-  { id: 'u_admin', ar: 'خالد الراشد', en: 'Khalid Al-Rashed', email: 'admin@alrasiyat.demo', role: 'ADMIN', deps: ['dep_eng'], tAr: 'المدير التنفيذي', tEn: 'Chief Executive' },
-  { id: 'u_noura', ar: 'نورة القحطاني', en: 'Noura Al-Qahtani', email: 'manager@alrasiyat.demo', role: 'PROJECT_MANAGER', deps: ['dep_eng', 'dep_site'], tAr: 'مديرة مشاريع', tEn: 'Project Manager' },
-  { id: 'u_faisal', ar: 'فيصل الدوسري', en: 'Faisal Al-Dosari', email: 'faisal@alrasiyat.demo', role: 'PROJECT_MANAGER', deps: ['dep_qa', 'dep_proc'], tAr: 'مدير الجودة والتشغيل', tEn: 'Quality & Operations Manager' },
-  { id: 'u_abdullah', ar: 'عبدالله الحربي', en: 'Abdullah Al-Harbi', email: 'employee@alrasiyat.demo', role: 'EMPLOYEE', deps: ['dep_eng'], tAr: 'مهندس مدني', tEn: 'Civil Engineer' },
-  { id: 'u_reem', ar: 'ريم الشهري', en: 'Reem Al-Shehri', email: 'reem@alrasiyat.demo', role: 'EMPLOYEE', deps: ['dep_eng'], tAr: 'مهندسة معمارية', tEn: 'Architect' },
-  { id: 'u_salman', ar: 'سلمان العنزي', en: 'Salman Al-Anazi', email: 'salman@alrasiyat.demo', role: 'EMPLOYEE', deps: ['dep_site'], tAr: 'مشرف موقع', tEn: 'Site Supervisor' },
-  { id: 'u_hind', ar: 'هند الزهراني', en: 'Hind Al-Zahrani', email: 'hind@alrasiyat.demo', role: 'EMPLOYEE', deps: ['dep_fin'], tAr: 'محاسبة', tEn: 'Accountant' },
-  { id: 'u_majed', ar: 'ماجد السبيعي', en: 'Majed Al-Subaie', email: 'majed@alrasiyat.demo', role: 'EMPLOYEE', deps: ['dep_proc'], tAr: 'أخصائي مشتريات', tEn: 'Procurement Specialist' },
-  { id: 'u_lama', ar: 'لمى المطيري', en: 'Lama Al-Mutairi', email: 'lama@alrasiyat.demo', role: 'EMPLOYEE', deps: ['dep_hr'], tAr: 'أخصائية موارد بشرية', tEn: 'HR Specialist' },
-  { id: 'u_turki', ar: 'تركي الغامدي', en: 'Turki Al-Ghamdi', email: 'turki@alrasiyat.demo', role: 'EMPLOYEE', deps: ['dep_qa'], tAr: 'مهندس جودة وسلامة', tEn: 'QHSE Engineer' },
-  { id: 'u_amal', ar: 'أمل الشمري', en: 'Amal Al-Shammari', email: 'amal@alrasiyat.demo', role: 'EMPLOYEE', deps: ['dep_eng'], tAr: 'مهندسة كهرباء', tEn: 'Electrical Engineer' },
-  { id: 'u_yousef', ar: 'يوسف المالكي', en: 'Yousef Al-Malki', email: 'yousef@alrasiyat.demo', role: 'EMPLOYEE', deps: ['dep_site'], tAr: 'مراقب تنفيذ', tEn: 'Construction Inspector' },
-  { id: 'u_dana', ar: 'دانة العمري', en: 'Dana Al-Omari', email: 'dana@alrasiyat.demo', role: 'EMPLOYEE', deps: ['dep_it'], tAr: 'محللة نظم', tEn: 'Systems Analyst' },
-  { id: 'u_omar', ar: 'عمر الجهني', en: 'Omar Al-Juhani', email: 'omar@alrasiyat.demo', role: 'EMPLOYEE', deps: ['dep_proc', 'dep_fin'], tAr: 'منسق عقود', tEn: 'Contracts Coordinator' },
+  { id: 'u_admin', ar: 'خالد الراشد', en: 'Khalid Al-Rashed', email: 'admin@dailytasks.demo', role: 'ADMIN', deps: ['dep_eng'], tAr: 'المدير التنفيذي', tEn: 'Chief Executive' },
+  { id: 'u_noura', ar: 'نورة القحطاني', en: 'Noura Al-Qahtani', email: 'manager@dailytasks.demo', role: 'PROJECT_MANAGER', deps: ['dep_eng', 'dep_site'], tAr: 'مديرة مشاريع', tEn: 'Project Manager' },
+  { id: 'u_faisal', ar: 'فيصل الدوسري', en: 'Faisal Al-Dosari', email: 'faisal@dailytasks.demo', role: 'PROJECT_MANAGER', deps: ['dep_qa', 'dep_proc'], tAr: 'مدير الجودة والتشغيل', tEn: 'Quality & Operations Manager' },
+  { id: 'u_abdullah', ar: 'عبدالله الحربي', en: 'Abdullah Al-Harbi', email: 'employee@dailytasks.demo', role: 'EMPLOYEE', deps: ['dep_eng'], tAr: 'مهندس مدني', tEn: 'Civil Engineer' },
+  { id: 'u_reem', ar: 'ريم الشهري', en: 'Reem Al-Shehri', email: 'reem@dailytasks.demo', role: 'EMPLOYEE', deps: ['dep_eng'], tAr: 'مهندسة معمارية', tEn: 'Architect' },
+  { id: 'u_salman', ar: 'سلمان العنزي', en: 'Salman Al-Anazi', email: 'salman@dailytasks.demo', role: 'EMPLOYEE', deps: ['dep_site'], tAr: 'مشرف موقع', tEn: 'Site Supervisor' },
+  { id: 'u_hind', ar: 'هند الزهراني', en: 'Hind Al-Zahrani', email: 'hind@dailytasks.demo', role: 'EMPLOYEE', deps: ['dep_fin'], tAr: 'محاسبة', tEn: 'Accountant' },
+  { id: 'u_majed', ar: 'ماجد السبيعي', en: 'Majed Al-Subaie', email: 'majed@dailytasks.demo', role: 'EMPLOYEE', deps: ['dep_proc'], tAr: 'أخصائي مشتريات', tEn: 'Procurement Specialist' },
+  { id: 'u_lama', ar: 'لمى المطيري', en: 'Lama Al-Mutairi', email: 'lama@dailytasks.demo', role: 'EMPLOYEE', deps: ['dep_hr'], tAr: 'أخصائية موارد بشرية', tEn: 'HR Specialist' },
+  { id: 'u_turki', ar: 'تركي الغامدي', en: 'Turki Al-Ghamdi', email: 'turki@dailytasks.demo', role: 'EMPLOYEE', deps: ['dep_qa'], tAr: 'مهندس جودة وسلامة', tEn: 'QHSE Engineer' },
+  { id: 'u_amal', ar: 'أمل الشمري', en: 'Amal Al-Shammari', email: 'amal@dailytasks.demo', role: 'EMPLOYEE', deps: ['dep_eng'], tAr: 'مهندسة كهرباء', tEn: 'Electrical Engineer' },
+  { id: 'u_yousef', ar: 'يوسف المالكي', en: 'Yousef Al-Malki', email: 'yousef@dailytasks.demo', role: 'EMPLOYEE', deps: ['dep_site'], tAr: 'مراقب تنفيذ', tEn: 'Construction Inspector' },
+  { id: 'u_dana', ar: 'دانة العمري', en: 'Dana Al-Omari', email: 'dana@dailytasks.demo', role: 'EMPLOYEE', deps: ['dep_it'], tAr: 'محللة نظم', tEn: 'Systems Analyst' },
+  { id: 'u_omar', ar: 'عمر الجهني', en: 'Omar Al-Juhani', email: 'omar@dailytasks.demo', role: 'EMPLOYEE', deps: ['dep_proc', 'dep_fin'], tAr: 'منسق عقود', tEn: 'Contracts Coordinator' },
 ];
 
 const departments = [
@@ -57,7 +57,7 @@ const departments = [
 ];
 
 const projects = [
-  { id: 'p_tower', ar: 'برج الراسيات التجاري', en: 'Al-Rasiyat Commercial Tower', dAr: 'برج مكاتب من 22 طابقاً على طريق الملك فهد — مرحلة الهيكل الإنشائي والتشطيبات.', dEn: '22-storey office tower on King Fahd Road — structural frame and finishing phase.', ago: 210 },
+  { id: 'p_tower', ar: 'برج الأعمال التجاري', en: 'Business Tower', dAr: 'برج مكاتب من 22 طابقاً على طريق الملك فهد — مرحلة الهيكل الإنشائي والتشطيبات.', dEn: '22-storey office tower on King Fahd Road — structural frame and finishing phase.', ago: 210 },
   { id: 'p_yasmin', ar: 'مجمع الياسمين السكني', en: 'Al-Yasmin Residential Compound', dAr: '64 فيلا سكنية مع المرافق والبنية التحتية — حي الياسمين، الرياض.', dEn: '64 villas with amenities and infrastructure — Al-Yasmin district, Riyadh.', ago: 160 },
   { id: 'p_hq', ar: 'تطوير المقر الرئيسي', en: 'Headquarters Renovation', dAr: 'إعادة تأهيل المقر الرئيسي وتجهيز مساحات العمل المشتركة.', dEn: 'Refurbishing the head office and fitting out shared workspaces.', ago: 95 },
   { id: 'p_iso', ar: 'برنامج الجودة ISO 9001', en: 'ISO 9001 Quality Program', dAr: 'تجهيز الشركة لشهادة الأيزو 9001 وتوثيق الإجراءات.', dEn: 'Preparing the company for ISO 9001 certification and documenting procedures.', ago: 120 },
@@ -151,7 +151,7 @@ export function buildSeed(now: number): Db {
     version: 2,
     seededAt: iso(now),
     currentUserId: null,
-    company: { id: 'co_1', name: T('شركة الراسيات', 'Al-Rasiyat Company'), timezone: 'Asia/Riyadh', reminderOffsetsMinutes: [1440, 60] },
+    company: { id: 'co_1', name: T('شركة تجريبية للمقاولات', 'Demo Contracting Co.'), timezone: 'Asia/Riyadh', reminderOffsetsMinutes: [1440, 60] },
     users: users.map((u, i) => ({
       id: u.id,
       name: { ar: u.ar, en: u.en },

@@ -189,12 +189,12 @@ describe('task workflow', () => {
 describe('administration & extras', () => {
   it('admin provisions a user once with a show-once password', async () => {
     as(ADMIN);
-    const u = await api.users.invite({ email: 'new.hire@alrasiyat.demo', name: 'New Hire', role: 'EMPLOYEE', passwordDelivery: 'SHOW_ONCE', departments: [{ departmentId: 'dep_hr' }] });
+    const u = await api.users.invite({ email: 'new.hire@dailytasks.demo', name: 'New Hire', role: 'EMPLOYEE', passwordDelivery: 'SHOW_ONCE', departments: [{ departmentId: 'dep_hr' }] });
     expect(u.temporaryPassword).toBeTruthy();
     expect((await api.users.get(u.id)).departments?.[0]?.id).toBe('dep_hr');
-    await expect(api.users.invite({ email: 'new.hire@alrasiyat.demo', name: 'Dup', role: 'EMPLOYEE' })).rejects.toMatchObject({ status: 409 });
+    await expect(api.users.invite({ email: 'new.hire@dailytasks.demo', name: 'Dup', role: 'EMPLOYEE' })).rejects.toMatchObject({ status: 409 });
     as(MANAGER);
-    await expect(api.users.invite({ email: 'x@alrasiyat.demo', name: 'X', role: 'EMPLOYEE' })).rejects.toMatchObject({ status: 403 });
+    await expect(api.users.invite({ email: 'x@dailytasks.demo', name: 'X', role: 'EMPLOYEE' })).rejects.toMatchObject({ status: 403 });
   });
 
   it('departments can be created and deactivated', async () => {

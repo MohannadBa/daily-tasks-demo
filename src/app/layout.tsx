@@ -9,9 +9,9 @@ import './globals.css';
 const plex = IBM_Plex_Sans_Arabic({ subsets: ['arabic', 'latin'], weight: ['400', '500', '600', '700'], display: 'swap', variable: '--font-plex-arabic' });
 
 export const metadata: Metadata = {
-  applicationName: 'الراسيات',
-  title: { default: 'الراسيات — إدارة المهام · Demo', template: '%s · الراسيات' },
-  description: 'نسخة تجريبية تفاعلية لمنصة إدارة المهام — Interactive demo of the Al-Rasiyat task-management platform (fictional data).',
+  applicationName: 'المهام اليومية',
+  title: { default: 'المهام اليومية · Daily Tasks — Demo', template: '%s · المهام اليومية' },
+  description: 'نسخة تجريبية تفاعلية لمنصة إدارة المهام — Interactive demo of the Daily Tasks management platform (fictional data).',
   icons: {
     icon: [
       { url: `${BASE_PATH}/icon.svg`, type: 'image/svg+xml' },

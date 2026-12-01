@@ -59,7 +59,7 @@ function OnboardingCard({ name, email, password, onClose }: { name: string; emai
         <p className="text-sm text-slate-600">{t('The user receives an invitation e-mail with a temporary password.')}</p>
       )}
       <ol className="mt-4 list-decimal space-y-1 ps-5 text-sm text-slate-600">
-        <li>{t('Open Al-Rasiyat and sign in with the e-mail and temporary password.')}</li>
+        <li>{t('Open Daily Tasks and sign in with the e-mail and temporary password.')}</li>
         <li>{t('Choose a new password when asked (required before anything else).')}</li>
         <li>{t('Install the app on the phone and enable notifications.')}</li>
       </ol>

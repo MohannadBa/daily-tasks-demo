@@ -1,10 +1,10 @@
-# الراسيات — إدارة المهام · Demo
+# المهام اليومية · Daily Tasks — Demo
 
 **Live demo:** https://mohannadba.github.io/alrasiyat-tasks-demo/
 
-نسخة تجريبية تفاعلية ومستقلة من منصة **الراسيات لإدارة المهام** — بنفس التصميم والهوية البصرية للنظام الأصلي، تعمل بالكامل داخل المتصفح ببيانات وهمية.
+نسخة تجريبية تفاعلية ومستقلة من منصة **المهام اليومية** لإدارة المهام — بنفس التصميم والألوان للنظام الأصلي، تعمل بالكامل داخل المتصفح ببيانات وهمية.
 
-An interactive, standalone demo of the **Al-Rasiyat task-management platform** — same UI, brand and responsive layout as the production system, running entirely in the browser on fictional data.
+An interactive, standalone demo of the **Daily Tasks** management platform — same UI, colours and responsive layout as the production system, running entirely in the browser on fictional data.
 
 > ⚠️ All people, projects, tasks and files in this demo are invented. There is no backend, no database, no API call and no connection to the real system. Everything you change is stored only in your browser (`localStorage`) and can be wiped with **Reset demo data**.
 

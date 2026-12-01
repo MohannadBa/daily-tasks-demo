@@ -108,7 +108,7 @@ export default function SettingsPage() {
         <Profile />
         <div id="install" className="scroll-mt-20 space-y-4 sm:space-y-6">
           <Card title={t('Push notifications')}>
-            <p className="mb-3 text-sm text-slate-600">{t('Get task alerts on your phone even when Al-Rasiyat is closed.')}</p>
+            <p className="mb-3 text-sm text-slate-600">{t('Get task alerts on your phone even when Daily Tasks is closed.')}</p>
             <LinkButton href="/settings/notifications">{t('Notification settings')}</LinkButton>
           </Card>
           <InstallCard />
