@@ -1,6 +1,6 @@
 # المهام اليومية · Daily Tasks — Demo
 
-**Live demo:** https://mohannadba.github.io/alrasiyat-tasks-demo/
+**Live demo:** https://mohannadba.github.io/daily-tasks-demo/
 
 نسخة تجريبية تفاعلية ومستقلة من منصة **المهام اليومية** لإدارة المهام — بنفس التصميم والألوان للنظام الأصلي، تعمل بالكامل داخل المتصفح ببيانات وهمية.
 
