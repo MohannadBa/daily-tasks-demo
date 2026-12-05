@@ -30,8 +30,8 @@ const TOUCH = `(() => {
 })();`;
 
 (async () => {
-  const browser = await chromium.launch();
-  const ctx = await browser.newContext({ viewport:{width:W,height:H}, deviceScaleFactor:2.5, isMobile:true, hasTouch:true, locale:'ar-SA', timezoneId:'Asia/Riyadh' });
+  const browser = await chromium.launch({args:['--force-device-scale-factor=2.5']});
+  const ctx = await browser.newContext({ viewport:{width:W,height:H}, isMobile:true, hasTouch:true, locale:'ar-SA', timezoneId:'Asia/Riyadh' });
   await ctx.addInitScript(TOUCH);
   const page = await ctx.newPage();
   const errors=[]; page.on('pageerror',e=>errors.push(e.message));
@@ -82,8 +82,9 @@ const TOUCH = `(() => {
       const f=now=>{const k=Math.min(1,(now-t0)/800); const e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2; p.scrollTop=y0+Math.max(0,d)*e; k<1?requestAnimationFrame(f):res();}; requestAnimationFrame(f);}));
     await swipe; await sleep(300);
     await tapNoScroll(sw,{after:900});
-    const r=page.getByRole('button',{name:role}); await r.waitFor(); await sleep(400);
-    await tap(r,{after:300}); await page.waitForURL(/demo\/$/);
+    const r=page.getByRole('button',{name:role}); await r.waitFor(); await sleep(400); mark('login_shown');
+    await tap(r,{after:250}); mark('login_tap'); await page.waitForURL(/demo\/$/);
+    await page.getByRole('link',{name:/^مكتملة/}).waitFor(); await page.waitForLoadState('networkidle').catch(()=>{}); await sleep(700); mark('dash_ready');
   }
 
   // ---------- setup (not recorded) ----------
@@ -96,7 +97,7 @@ const TOUCH = `(() => {
   cdp.on('Page.screencastFrame', async f=>{ const fn=`f${String(idx++).padStart(6,'0')}.jpg`;
     fs.writeFileSync(`${OUT}/frames/${fn}`, Buffer.from(f.data,'base64')); frames.push({fn,t:f.metadata.timestamp});
     cdp.send('Page.screencastFrameAck',{sessionId:f.sessionId}).catch(()=>{}); });
-  await cdp.send('Page.startScreencast',{format:'jpeg',quality:92,maxWidth:1080,maxHeight:1920,everyNthFrame:1});
+  await cdp.send('Page.startScreencast',{format:'jpeg',quality:100,maxWidth:1080,maxHeight:1920,everyNthFrame:1});
   await sleep(500); await ind(cur[0],cur[1],0); await sleep(300);
 
   // ===== Scene 1 – Dashboard =====

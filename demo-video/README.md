@@ -2,13 +2,13 @@
 
 | File | What it is |
 | --- | --- |
-| `daily-tasks-demo-final.mp4` | Edited demo for LinkedIn: **1080×1920 (9:16), 30 fps, H.264, 72.5 s** |
-| `daily-tasks-demo-raw.mp4` | Unedited screen recording of the same session: 1080×1920, 30 fps, 128.3 s |
+| `daily-tasks-demo-final.mp4` | Edited demo for LinkedIn: **1080×1920 (9:16), 30 fps, H.264, 73.8 s** |
+| `daily-tasks-demo-raw.mp4` | Unedited screen recording of the same session: 1080×1920, 30 fps, 132.8 s |
 | `thumbnail.png` | Opening title card (usable as a post thumbnail) |
 | `tools/` | Scripts used to record and edit (Playwright + ffmpeg) |
 
 Recorded against the live demo https://mohannadba.github.io/daily-tasks-demo/ in its default Arabic (RTL) UI,
-in a 432×768 phone viewport at 2.5× pixel density (mobile app shell with bottom tab bar). The demo stores
+in a 432×768 phone viewport rendered natively at 2.5× pixel density (Chromium `--force-device-scale-factor=2.5`), so every frame is a true 1080×1920 capture — no upscaling (mobile app shell with bottom tab bar). The demo stores
 everything in the browser's `localStorage`; the recording started from freshly reset sample data, and no
 application code or deployment was touched.
 
@@ -18,17 +18,17 @@ application code or deployment was touched.
 | --- | --- | --- |
 | 0:00 | **نظام إدارة المهام اليومية** | Opening title |
 | 0:03 | ١ لوحة متابعة المهام | Manager (نورة القحطاني) dashboard: KPI cards (assigned 11, waiting for review 2, completed 9…), upcoming deadlines, employee performance & workload |
-| 0:09 | ٢ إنشاء المهام وإسنادها | **New task**: project برج الأعمال التجاري, department الإدارة الهندسية, assignee عبدالله الحربي, title *فحص الأنظمة الكهربائية – المبنى أ*, description, deadline 8 Dec 2026 14:00, priority **عالية** → Create. Toast “تم إنشاء المهمة وإشعار الموظف.” and the new task page |
-| 0:25 | ٣ تنفيذ الموظف للمهام | Switch to the employee account (role picker), employee dashboard, **notifications** (“مهمة جديدة — أسند إليك نورة القحطاني…”), open the task from the notification: priority, deadline, description |
-| 0:35 | ٤ إنجاز المهمة ومراجعتها | **Start task** (“بدأ العمل”), *تسليم العمل* tab, completion comment typed, **إرسال للاعتماد** → status “بانتظار الاعتماد” |
-| 0:44 | ٤ إنجاز المهمة ومراجعتها | Switch back to the manager, dashboard (waiting for review 3), **review inbox** shows the submission + comment, open task, **اعتماد** → “تم اعتماد المهمة”, status مكتملة, time accounting “أُنجزت في الوقت” |
-| 0:57 | ٥ متابعة الأداء | Private **5-star performance rating** saved, dashboard now shows **مكتملة 10**, completed-tasks list with the new task on top (مكتملة, ★★★★★) |
-| 1:08 | **تحويل التحديات الواقعية إلى حلول برمجية عملية** | Closing title |
+| 0:10 | ٢ إنشاء المهام وإسنادها | **New task**: project برج الأعمال التجاري, department الإدارة الهندسية, assignee عبدالله الحربي, title *فحص الأنظمة الكهربائية – المبنى أ*, description, deadline 8 Dec 2026 14:00, priority **عالية** → Create. Toast “تم إنشاء المهمة وإشعار الموظف.” and the new task page |
+| 0:26 | ٣ تنفيذ الموظف للمهام | Switch to the employee account (role picker), employee dashboard, **notifications** (“مهمة جديدة — أسند إليك نورة القحطاني…”), open the task from the notification: priority, deadline, description |
+| 0:36 | ٤ إنجاز المهمة ومراجعتها | **Start task** (“بدأ العمل”), *تسليم العمل* tab, completion comment typed, **إرسال للاعتماد** → status “بانتظار الاعتماد” |
+| 0:46 | ٤ إنجاز المهمة ومراجعتها | Switch back to the manager, dashboard (waiting for review 3), **review inbox** shows the submission + comment, open task, **اعتماد** → “تم اعتماد المهمة”, status مكتملة, time accounting “أُنجزت في الوقت” |
+| 0:59 | ٥ متابعة الأداء | Private **5-star performance rating** saved, dashboard now shows **مكتملة 10**, completed-tasks list with the new task on top (مكتملة, ★★★★★) |
+| 1:10 | **تحويل التحديات الواقعية إلى حلول برمجية عملية** | Closing title |
 
-Edits: waiting time after page transitions and account-switch loading skeletons were cut; typing and
+Edits: waiting time after page transitions, account-switch loading skeletons and the app's brief “جارِ التحميل…” loading states were cut; typing and
 long hovers are sped up (1.15×–2.6×); 0.3 s cross-fades at cuts, 0.5 s fades to/from title cards. Tap
 indicator (finger dot + ripple) is an overlay drawn during recording; the app UI is otherwise unchanged.
-Title/caption cards use the app's own font (IBM Plex Sans Arabic) and colours.
+Edited from a lossless intermediate; final encode x264 CRF 10. Title/caption cards use the app's own font (IBM Plex Sans Arabic) and colours.
 
 ## Not shown / limitations
 
